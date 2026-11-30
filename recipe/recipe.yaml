@@ -13,7 +13,7 @@ source:
   sha256: 25a3defd39462b163df4b66af3b501867a6599bdb8ad17f4c3c7ab7f558d1d99
 
 build:
-  number: 0
+  number: 1
   python:
     entry_points:
       - snowflake-dump-ocsp-response = snowflake.connector.tool.dump_ocsp_response:main
