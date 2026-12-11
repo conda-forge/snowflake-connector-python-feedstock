@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: snowflake-connector-python
-  version: "5.2.0"
+  version: "5.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/snowflake_connector_python-${{ version }}.tar.gz
-  sha256: f358bf77d14e18f852cbaeabe31fcd41cb89bc39df43442f42647f675d984bb3
+  sha256: 66358cb2daf4e0c57ebdf8817796c69ce80df432a30a5506889e4e5cbcd01e8f
   patches:
     # cargo writes to <target-dir>/<triple>/release when CARGO_BUILD_TARGET is set
     - 0001-respect-CARGO_BUILD_TARGET.patch
